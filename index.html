@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:black;
+color:white;
+overflow:hidden;
+}
+
+section{
+display:none;
+height:100vh;
+width:100%;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.active{
+display:flex;
+animation: fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+h1{
+color:#8B0000;
+font-size:42px;
+}
+
+h2{
+color:#fff;
+font-size:28px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:15px;
+max-width:600px;
+line-height:1.8;
+}
+
+button{
+margin-top:20px;
+padding:10px 20px;
+border:none;
+background:#8B0000;
+color:white;
+cursor:pointer;
+border-radius:10px;
+font-size:16px;
+}
+
+.bigM{
+font-size:80px;
+color:#8B0000;
+font-family: cursive;
+margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="active" id="p1">
+<h1>Happy Birthday 🎉</h1>
+<div class="bigM">M</div>
+<h2>Happy Birthday to You 💫</h2>
+<p>اضغط Next</p>
+<button onclick="next()">Next</button>
+</section>
+
+<!-- PAGE 2 -->
+<section id="p2">
+<h1>الحرف ✨</h1>
+<div class="bigM">M</div>
+<div class="card">
+Mili 🤍
+</div>
+<button onclick="next()">Next</button>
+</section>
+
+<!-- PAGE 3 -->
+<section id="p3">
+<h1>الصفات 💖</h1>
+<div class="card">
+حلوتي 🌸<br>
+قمر 🌙<br>
+لطيفة 💕<br>
+كيوت 🧸<br>
+بكمي 🤍
+</div>
+<button onclick="next()">Next</button>
+</section>
+
+<!-- PAGE 4 -->
+<section id="p4">
+<h1>رسالة ❤️</h1>
+<div class="card">
+اتمنى عيد ميلادك يمر زي ما تبي وكل ايامك حلوة وعقبال المية سنه واكون فيها 🌚<br><br>
+
+قريب نكمل سنه مع بعض وأول عيد ميلاد حقك أكون موجود.<br>
+عيد ميلاد سعيد ويارب السنة الجاية تكون أفضل وتحققين كل اللي تبينه 💫<br><br>
+
+أحبك وأتمنى أكون معك دايمًا، مو بس الأيام الحلوة حتى الصعبة 🤍
+</div>
+<button onclick="next()">Next</button>
+</section>
+
+<!-- PAGE 5 -->
+<section id="p5">
+<h1>💖 النهاية</h1>
+<div class="card">
+Happy Birthday Mili 🎂✨<br><br>
+كل سنة وأنتِ بخير 🤍
+</div>
+</section>
+
+<script>
+let current = 1;
+
+function next(){
+document.getElementById("p"+current).classList.remove("active");
+current++;
+document.getElementById("p"+current).classList.add("active");
+}
+</script>
+
+</body>
+</html>
